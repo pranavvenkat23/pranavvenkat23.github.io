@@ -37,8 +37,7 @@
   role: "Sole developer"
   what: >
     Enter an income, filing status, and ZIP code to get a personal federal tax receipt, a map of
-    federal awards nearby, and a what-if budget simulator. Submitted to the Congressional App
-    Challenge; every dollar figure traces to an official federal source.
+    federal awards nearby, and a what-if budget simulator. Every dollar figure traces to an official federal source.
   built:
     - "<strong>One allocation engine.</strong> The tax receipt and the simulator call the same pure module. Federal income tax is computed from IRS brackets and the standard deduction, then split across budget functions in proportion to real Treasury outlays, so line items sum exactly to the computed tax."
     - "<strong>Invariant-preserving simulation.</strong> Moving money between budget categories conserves the total exactly, so the simulator cannot create or destroy dollars; the unit tests assert this."
