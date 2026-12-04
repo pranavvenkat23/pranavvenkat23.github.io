@@ -1,7 +1,7 @@
 # pranavvenkat23.github.io
 
 Source for [pranavvenkat23.github.io](https://pranavvenkat23.github.io/), the personal
-research and engineering site of Pranav Venkateswaran.
+research and engineering portfolio site of Pranav Venkateswaran.
 
 A Jekyll site based on [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io)
 (MIT, © 2022 Yi Ren), substantially restyled and restructured. Deployed by GitHub Pages
