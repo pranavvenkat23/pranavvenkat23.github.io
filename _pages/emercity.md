@@ -10,7 +10,7 @@ description: "Design, architecture, testing, and known limits of Emercity, an of
 
 # Emercity: architecture notes
 
-<p class="case__summary">An offline-first household emergency app that ranks who in a home needs help first, for each hazard, and keeps working with no signal. Congressional App Challenge 2026 entry.</p>
+<p class="case__summary">An offline-first household emergency app that ranks who in a home needs help first, for each hazard, and keeps working with no signal. Winner, 2026 Congressional App Challenge (VA-10).</p>
 
 <ul class="evidence">
   <li><a href="https://github.com/pranavvenkat23/emercity">Code</a></li>

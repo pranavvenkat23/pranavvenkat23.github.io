@@ -9,8 +9,8 @@
   image_alt: "Three Emercity screens: the household home view, the per-hazard priority order, and active Emergency Mode"
   what: >
     Tells a household what to do first in a power outage, winter storm, flood, fire, chemical
-    spill, or hurricane, ranked by who in that specific home is most at risk. Built for the
-    Congressional App Challenge.
+    spill, or hurricane, ranked by who in that specific home is most at risk. Winner of the 2026
+    Congressional App Challenge (VA-10).
   built:
     - "<strong>Deterministic safety logic.</strong> The priority engine, countdowns, and emergency playbooks are pure rule-based functions with injectable clocks. No generative model makes any emergency decision, so every ranking can be explained to the user and tested against fixtures."
     - "<strong>Local-first persistence.</strong> Every write lands in an encrypted SQLite database (SQLCipher, key in the device keychain) before anything touches the network, so the app is fully usable offline."

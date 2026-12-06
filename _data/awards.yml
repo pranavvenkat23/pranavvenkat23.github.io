@@ -1,4 +1,16 @@
 # Honors and awards, in display order. `year` can be left empty.
+- title: "Winner, Congressional App Challenge (VA-10)"
+  org: "U.S. House of Representatives"
+  url: "#project-emercity"
+  year: "2026"
+  note: "For Emercity, an offline-first household emergency app."
+
+- title: "Accepted for oral presentation; sole author"
+  org: "AAAI-27 GSR-VLM Workshop"
+  url: "#research-vlm"
+  year: "2026"
+  note: "Shape, Seam, or Sense? Probing the Cues Vision-Language Models Use to Reassemble Natural and Biomedical Images."
+
 - title: "Abstract accepted for poster presentation; co-author and co-presenter"
   org: "American Society for Gravitational and Space Research (ASGSR) 2026 Annual Meeting"
   url: "#research-genelab"

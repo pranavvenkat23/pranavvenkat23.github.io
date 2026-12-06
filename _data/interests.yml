@@ -3,7 +3,7 @@
   summary: "Diagnosing which evidence vision-language models actually use when they appear to reason. I build controlled benchmarks that remove one visual cue at a time inside the same image, then check whether a reported effect survives shortcut baselines, content-matched distractors, answer-preference bias, and prompt-format sensitivity before interpreting it."
   topics: ["Vision-language models", "Cue ablation", "Shortcut baselines", "Calibrated scoring", "Pre-registered analysis", "Biomedical imaging"]
   work:
-    - label: "Shape, Seam, or Sense? (AAAI-27 workshop, under review)"
+    - label: "Shape, Seam, or Sense? (AAAI-27 GSR-VLM Workshop, oral)"
       url: "#research-vlm"
 
 - title: "Computational Biology & Biomedical ML"

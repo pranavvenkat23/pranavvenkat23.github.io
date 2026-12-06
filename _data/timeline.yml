@@ -1,9 +1,19 @@
 # Timeline, newest first. Rendered directly under About.
 # kind sets the dot and tag colour: review / engineering / accepted / selection / presentation / position / course
+- date: "2026.12"
+  kind: "accepted"
+  tag: "Award"
+  text: 'Won the <strong>2026 Congressional App Challenge</strong> for Virginia&#39;s 10th District (VA-10) with <a href="#project-emercity"><strong>Emercity</strong></a>.'
+
+- date: "2026.12"
+  kind: "accepted"
+  tag: "Accepted"
+  text: '<a href="#research-vlm"><strong>Shape, Seam, or Sense?</strong></a> accepted for oral presentation at the <strong>AAAI-27 GSR-VLM Workshop</strong>.'
+
 - date: "2026.11"
   kind: "review"
-  tag: "Under review"
-  text: 'Submitted <a href="#research-vlm"><strong>Shape, Seam, or Sense?</strong></a>, an independent study of which visual cues vision-language models use, to an <strong>AAAI-27</strong> workshop (name withheld for double-blind review).'
+  tag: "Submitted"
+  text: 'Submitted <a href="#research-vlm"><strong>Shape, Seam, or Sense?</strong></a>, an independent study of which visual cues vision-language models use, to an <strong>AAAI-27</strong> workshop.'
 
 - date: "2026.10"
   kind: "engineering"

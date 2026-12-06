@@ -4,7 +4,7 @@
   kind: "Vision-language model evaluation; ML peptide design"
   period: "2026 - present"
   points:
-    - "Designed and ran a pre-registered benchmark study of vision-language models, now under review at an AAAI-27 workshop, and co-built D-Select, a peptide-design pipeline for tuberculosis breath diagnostics."
+    - "Designed and ran a pre-registered benchmark study of vision-language models, accepted for oral presentation at the AAAI-27 GSR-VLM Workshop, and co-built D-Select, a peptide-design pipeline for tuberculosis breath diagnostics."
   links:
     - label: "VLM study"
       url: "#research-vlm"
